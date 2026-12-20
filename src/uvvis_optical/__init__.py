@@ -1,0 +1,32 @@
+"""UV-Vis Optical Analyzer: Optical band gap (Tauc), Urbach energy and optical constants of thin films from UV-Vis transmittance and reflectance, with detector-saturation checks."""
+from .core import (
+    VERSION,
+    Spectrum,
+    read_spectrum,
+    saturation_mask,
+    absorption,
+    tauc_fit,
+    urbach_fit,
+    film_on_substrate_R,
+    n_from_R,
+    optical_constants,
+    empirical_n,
+    analyze,
+    summary_rows,
+    spectra_table,
+    write_csv,
+    write_excel,
+    comparison_rows,
+    fmt,
+    plot_spectra,
+    plot_absorption,
+    plot_tauc,
+    plot_urbach,
+    plot_nk,
+    plot_sigma,
+    plot_eps,
+    show_figures,
+    build_pdf_report,
+    main)
+
+__version__ = VERSION

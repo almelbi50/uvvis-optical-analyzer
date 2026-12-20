@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "UV-Vis Optical Analyzer"
+abstract: >-
+  Optical band gap (Tauc), Urbach energy and optical constants of thin films from UV-Vis transmittance and reflectance, with detector-saturation checks.
+type: software
+license: MIT
+version: "2.0.0"
+date-released: "2026-11-22"
+authors:
+  - given-names: "Mohammd"
+    family-names: "Almelbi"
+  - name: "phy-lab.com"
+    website: "https://phy-lab.com"
+repository-code: "https://github.com/almelbi50/uvvis-optical-analyzer"
+url: "https://phy-lab.com"
+keywords:
+  - UV-Vis spectroscopy
+  - Tauc plot
+  - optical band gap
+  - Urbach energy
+  - thin films
+  - refractive index

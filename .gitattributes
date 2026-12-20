@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+# data files keep their exact bytes (some test CRLF and odd separators)
+tests/data/** -text

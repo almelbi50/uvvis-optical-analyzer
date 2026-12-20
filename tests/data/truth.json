@@ -1,0 +1,27 @@
+{
+ "S1": {
+  "Eg": 4.3,
+  "Eu": 120,
+  "d": 300,
+  "n": 1.9,
+  "transition": "direct"
+ },
+ "S2": {
+  "Eg": 3.2,
+  "Eu": 60,
+  "d": 400,
+  "transition": "indirect"
+ },
+ "S3": {
+  "Eg": 4.3,
+  "Eu": 120,
+  "d": 3000,
+  "transition": "direct"
+ },
+ "S4": {
+  "Eg": 2.4,
+  "Eu": 40,
+  "d": 200,
+  "transition": "direct"
+ }
+}

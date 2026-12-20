@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uvvis-optical-analyzer"
+version = "2.0.0"
+description = "Optical band gap (Tauc), Urbach energy and optical constants of thin films from UV-Vis transmittance and reflectance, with detector-saturation checks"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Mohammd Almelbi (phy-lab.com)" }]
+keywords = ["UV-Vis spectroscopy", "Tauc plot", "optical band gap", "Urbach energy", "thin films", "refractive index"]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Education",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Natural Language :: English",
+    "Natural Language :: Arabic",
+]
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.9",
+    "matplotlib>=3.6",
+    "pandas>=1.5",
+    "openpyxl>=3.0",
+    "arabic-reshaper>=3.0",
+    "python-bidi>=0.4"
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7", "pymupdf>=1.23"]
+colab = ["ipywidgets>=8"]
+exe = ["pyinstaller>=6"]
+
+[project.scripts]
+uvvis-optical-analyzer = "uvvis_optical.core:main"
+
+[project.gui-scripts]
+uvvis-optical-analyzer-gui = "uvvis_optical.app:main"
+
+[project.urls]
+Homepage = "https://phy-lab.com"
+Source = "https://github.com/almelbi50/uvvis-optical-analyzer"
+Issues = "https://github.com/almelbi50/uvvis-optical-analyzer/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+uvvis_optical = ["assets/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
